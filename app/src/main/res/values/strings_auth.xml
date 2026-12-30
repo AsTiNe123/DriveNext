@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Общие -->
+    <string name="error_dialog_title">Ошибка</string>
+    <string name="ok_button">OK</string>
+    <string name="back_button">Назад</string>
+    <string name="loading">Загрузка…</string>
+
+    <!-- Вход/регистрация -->
+    <string name="sign_in_button">Войти</string>
+    <string name="sign_up_button">Зарегистрироваться</string>
+
+    <!-- Вход в аккаунт -->
+    <string name="login_title">Вход в аккаунт</string>
+    <string name="email_hint">Электронная почта</string>
+    <string name="password_hint">Пароль</string>
+    <string name="sign_in_google_button">Войти через Google</string>
+    <string name="no_account_hint">Нет аккаунта?</string>
+    <string name="oauth_no_browser">Не найдено приложение для открытия браузера.</string>
+    <string name="oauth_failed">Не удалось выполнить вход через Google.</string>
+
+    <!-- Регистрация -->
+    <string name="register_title">Создайте аккаунт</string>
+    <string name="register_step_1">Шаг 1 из 3</string>
+    <string name="register_step_2">Шаг 2 из 3</string>
+    <string name="register_step_3">Шаг 3 из 3</string>
+    <string name="create_password_hint">Придумайте пароль</string>
+    <string name="repeat_password_hint">Повторите пароль</string>
+    <string name="terms_agreement">Я согласен с условиями обслуживания и политикой конфиденциальности</string>
+
+    <string name="last_name_hint">Фамилия</string>
+    <string name="first_name_hint">Имя</string>
+    <string name="middle_name_hint">Отчество (необязательно)</string>
+    <string name="birth_date_hint">Дата рождения (ММ/ДД/ГГГГ)</string>
+    <string name="gender_label">Пол</string>
+    <string name="gender_male">Мужской</string>
+    <string name="gender_female">Женский</string>
+
+    <string name="profile_photo_label">Фото профиля (необязательно)</string>
+    <string name="license_number_hint">Номер водительского удостоверения</string>
+    <string name="license_issue_date_hint">Дата выдачи (ДД/ММ/ГГГГ)</string>
+    <string name="license_photo_label">Фото водительского удостоверения</string>
+    <string name="passport_photo_label">Фото паспорта</string>
+    <string name="upload_photo_button">Загрузить фото</string>
+    <string name="photo_uploaded">Фото загружено</string>
+    <string name="photo_source_title">Добавить фото</string>
+    <string name="photo_source_gallery">Выбрать из галереи</string>
+    <string name="photo_source_camera">Сделать снимок</string>
+    <string name="choose_date_title">Выбор даты</string>
+    <string name="camera_unavailable">Не удалось открыть камеру.</string>
+
+    <!-- Сообщения об ошибках валидации -->
+    <string name="error_invalid_email">Введите корректный адрес электронной почты.</string>
+    <string name="error_passwords_mismatch">Пароли не совпадают.</string>
+    <string name="error_terms_required">Необходимо согласиться с условиями обслуживания и политикой конфиденциальности.</string>
+    <string name="error_fill_required">Пожалуйста, заполните все обязательные поля.</string>
+    <string name="error_invalid_birth_date">Введите корректную дату рождения.</string>
+    <string name="error_invalid_issue_date">Введите корректную дату выдачи.</string>
+    <string name="error_photos_required">Пожалуйста, загрузите все необходимые фото.</string>
+    <string name="error_license_length">Номер водительского удостоверения должен содержать 10 символов.</string>
+
+    <!-- Успешная регистрация -->
+    <string name="success_title">Регистрация завершена</string>
+    <string name="success_message">Ваш аккаунт создан. Можно искать автомобиль для следующей поездки.</string>
+
+</resources>

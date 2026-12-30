@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/surface_soft">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="16dp">
+
+            <TextView
+                style="@style/Text.ScreenTitle"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:gravity="center"
+                android:text="@string/settings_title" />
+
+            <!-- Профиль пользователя -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.DriveNext.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:id="@+id/rowProfile"
+                    style="@style/Widget.DriveNext.SettingRow"
+                    android:paddingTop="16dp"
+                    android:paddingBottom="16dp">
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:id="@+id/ivAvatar"
+                        android:layout_width="56dp"
+                        android:layout_height="56dp"
+                        android:background="@color/purple_light"
+                        android:contentDescription="@null"
+                        android:padding="14dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/ic_person"
+                        app:shapeAppearanceOverlay="@style/ShapeAppearance.DriveNext.Circle" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tvName"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:ellipsize="end"
+                            android:maxLines="1"
+                            android:textColor="@color/text_primary"
+                            android:textSize="17sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvEmail"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp"
+                            android:ellipsize="end"
+                            android:maxLines="1"
+                            android:textColor="@color/text_secondary"
+                            android:textSize="13sp" />
+                    </LinearLayout>
+
+                    <ImageView style="@style/Widget.DriveNext.SettingChevron" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Основное меню -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.DriveNext.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:id="@+id/rowBookings"
+                        style="@style/Widget.DriveNext.SettingRow">
+
+                        <ImageView
+                            style="@style/Widget.DriveNext.SettingIcon"
+                            android:src="@drawable/ic_bookings" />
+
+                        <TextView
+                            style="@style/Widget.DriveNext.SettingTitle"
+                            android:text="@string/settings_my_bookings" />
+
+                        <ImageView style="@style/Widget.DriveNext.SettingChevron" />
+                    </LinearLayout>
+
+                    <View style="@style/Widget.DriveNext.Divider" />
+
+                    <LinearLayout
+                        android:id="@+id/rowTheme"
+                        style="@style/Widget.DriveNext.SettingRow">
+
+                        <ImageView
+                            style="@style/Widget.DriveNext.SettingIcon"
+                            android:src="@drawable/ic_theme" />
+
+                        <TextView
+                            style="@style/Widget.DriveNext.SettingTitle"
+                            android:text="@string/settings_theme" />
+
+                        <ImageView style="@style/Widget.DriveNext.SettingChevron" />
+                    </LinearLayout>
+
+                    <View style="@style/Widget.DriveNext.Divider" />
+
+                    <LinearLayout
+                        android:id="@+id/rowNotifications"
+                        style="@style/Widget.DriveNext.SettingRow">
+
+                        <ImageView
+                            style="@style/Widget.DriveNext.SettingIcon"
+                            android:src="@drawable/ic_bell" />
+
+                        <TextView
+                            style="@style/Widget.DriveNext.SettingTitle"
+                            android:text="@string/settings_notifications" />
+
+                        <ImageView style="@style/Widget.DriveNext.SettingChevron" />
+                    </LinearLayout>
+
+                    <View style="@style/Widget.DriveNext.Divider" />
+
+                    <LinearLayout
+                        android:id="@+id/rowConnectCar"
+                        style="@style/Widget.DriveNext.SettingRow">
+
+                        <ImageView
+                            style="@style/Widget.DriveNext.SettingIcon"
+                            android:src="@drawable/ic_car_connect" />
+
+                        <TextView
+                            style="@style/Widget.DriveNext.SettingTitle"
+                            android:text="@string/settings_connect_car" />
+
+                        <ImageView style="@style/Widget.DriveNext.SettingChevron" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Помощь и приглашение -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.DriveNext.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:id="@+id/rowHelp"
+                        style="@style/Widget.DriveNext.SettingRow">
+
+                        <ImageView
+                            style="@style/Widget.DriveNext.SettingIcon"
+                            android:src="@drawable/ic_help" />
+
+                        <TextView
+                            style="@style/Widget.DriveNext.SettingTitle"
+                            android:text="@string/settings_help" />
+
+                        <ImageView style="@style/Widget.DriveNext.SettingChevron" />
+                    </LinearLayout>
+
+                    <View style="@style/Widget.DriveNext.Divider" />
+
+                    <LinearLayout
+                        android:id="@+id/rowInvite"
+                        style="@style/Widget.DriveNext.SettingRow">
+
+                        <ImageView
+                            style="@style/Widget.DriveNext.SettingIcon"
+                            android:src="@drawable/ic_mail" />
+
+                        <TextView
+                            style="@style/Widget.DriveNext.SettingTitle"
+                            android:text="@string/settings_invite" />
+
+                        <ImageView style="@style/Widget.DriveNext.SettingChevron" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </ScrollView>
+
+    <include
+        android:id="@+id/progressOverlay"
+        layout="@layout/layout_progress_overlay" />
+
+</FrameLayout>

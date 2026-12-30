@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DriveNext</string>
+    <string name="app_slogan">Поможем найти твою следующую поездку</string>
+
+    <string name="no_internet_title">Нет подключения\nк интернету</string>
+    <string name="no_internet_subtitle">Проверьте подключение и повторите попытку</string>
+    <string name="retry_button">Повторить попытку</string>
+    <string name="retry_failed">Не удалось подключиться к интернету</string>
+
+    <string name="skip_button">Пропустить</string>
+    <string name="next_button">Далее</string>
+    <string name="start_button">Поехали</string>
+
+    <string name="onboarding_title_1">Аренда автомобилей</string>
+    <string name="onboarding_desc_1">Открой для себя удобный и доступный способ передвижения</string>
+    <string name="onboarding_title_2">Безопасно и удобно</string>
+    <string name="onboarding_desc_2">Арендуй автомобиль и наслаждайся его удобством</string>
+    <string name="onboarding_title_3">Лучшие предложения</string>
+    <string name="onboarding_desc_3">Выбирай понравившееся среди сотен доступных автомобилей</string>
+
+    <string name="car_photo_counter">Фото %1$d из %2$d ›</string>
+</resources>

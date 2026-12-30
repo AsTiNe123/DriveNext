@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="dot_width_selected">24dp</dimen>
+    <dimen name="dot_width_unselected">8dp</dimen>
+    <dimen name="avatar_placeholder_padding_small">14dp</dimen>
+    <dimen name="avatar_placeholder_padding_large">28dp</dimen>
+</resources>

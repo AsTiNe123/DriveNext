@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:name=".DriveNextApp"
+        android:allowBackup="true"
+        android:icon="@drawable/ic_launcher"
+        android:roundIcon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:theme="@style/Theme.DriveNext"
+        android:supportsRtl="true">
+
+        <activity android:name=".ui.listing.ListingActivity" android:exported="false" />
+        <activity
+            android:name=".ui.splash.SplashActivity"
+            android:theme="@style/Theme.DriveNext.Splash"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.noconnection.NoInternetActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.onboarding.OnboardingActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.auth.AuthChoiceActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.auth.login.LoginActivity"
+            android:exported="true"
+            android:launchMode="singleTask">
+            <!-- Возврат из браузера после входа через Google (Supabase OAuth redirect). -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data
+                    android:host="auth-callback"
+                    android:scheme="drivenext" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.auth.register.RegistrationActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.auth.register.RegistrationSuccessActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.main.MainActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustPan" />
+
+        <activity
+            android:name=".ui.profile.ProfileActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.details.CarDetailsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.booking.BookingActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.booking.BookingSuccessActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.booking.MyBookingsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.booking.BookingDetailsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.common.PlaceholderActivity"
+            android:exported="false" />
+
+        <!-- Выдаёт камере Uri для сохранения снимка (см. res/xml/file_paths.xml). -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+    </application>
+
+</manifest>

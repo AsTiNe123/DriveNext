@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Нижнее меню -->
+    <string name="nav_home">Главная</string>
+    <string name="nav_favorites">Избранное</string>
+    <string name="nav_settings">Настройки</string>
+
+    <!-- Главная -->
+    <string name="search_hint">Введите марку автомобиля</string>
+    <string name="home_title">Давайте найдем автомобиль</string>
+    <string name="search_results_title">Результаты поиска</string>
+    <string name="price_per_day_suffix"> в день</string>
+    <string name="price_format">%1$d ₽</string>
+    <string name="book_button">Забронировать</string>
+    <string name="details_button">Детали</string>
+    <string name="cars_empty_title">Ничего не найдено</string>
+    <string name="cars_empty_message">Попробуйте изменить запрос или поискать другую марку</string>
+    <string name="load_error_message">Не удалось загрузить данные. Попробуйте снова.</string>
+    <string name="search_error_message">Не удалось выполнить поиск. Попробуйте снова.</string>
+
+    <!-- Настройки -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_my_bookings">Мои бронирования</string>
+    <string name="settings_theme">Тема</string>
+    <string name="settings_notifications">Уведомления</string>
+    <string name="settings_connect_car">Подключить свой автомобиль</string>
+    <string name="settings_help">Помощь</string>
+    <string name="settings_invite">Пригласи друга</string>
+    <string name="settings_soon">Этот раздел появится в следующих версиях</string>
+    <string name="invite_text">Арендуй автомобиль в DriveNext — поможем найти твою следующую поездку!</string>
+    <string name="invite_chooser_title">Пригласить друга</string>
+
+    <!-- Профиль -->
+    <string name="profile_title">Профиль</string>
+    <string name="profile_joined">Присоединился в %1$s</string>
+    <string name="profile_email">Электронная почта</string>
+    <string name="profile_password">Пароль</string>
+    <string name="profile_change_password">Поменять пароль</string>
+    <string name="profile_google">Google</string>
+    <string name="profile_logout">Выйти из профиля</string>
+    <string name="profile_avatar_description">Аватар. Нажмите, чтобы выбрать новое фото</string>
+
+    <!-- Заглушки экранов следующих лабораторных -->
+    <string name="placeholder_message">Этот экран будет реализован в следующих лабораторных работах</string>
+    <string name="placeholder_connect_car">Добавление автомобиля</string>
+    <string name="retry_load_button">Повторить</string>
+
+    <!-- Избранное -->
+    <string name="favorites_title">Избранное</string>
+    <string name="favorites_empty_title">Пока пусто</string>
+    <string name="favorites_empty_message">Нажмите на сердце на экране «Детали», чтобы добавить автомобиль в избранное</string>
+
+    <!-- Детали автомобиля -->
+    <string name="details_title">Детали</string>
+    <string name="details_address_label">Адрес нахождения</string>
+    <string name="details_description_label">Описание</string>
+    <string name="price_per_day_short">%1$d ₽/день</string>
+    <string name="favorite_add_description">Добавить в избранное</string>
+    <string name="favorite_remove_description">Убрать из избранного</string>
+    <string name="details_seats_format">%1$d мест</string>
+    <string name="favorite_error">Не удалось добавить в избранное. Попробуйте снова.</string>
+
+    <!-- Оформление аренды -->
+    <string name="booking_title">Оформление аренды</string>
+    <string name="booking_start_label">Начало аренды:</string>
+    <string name="booking_end_label">Конец аренды:</string>
+    <string name="booking_pick_start_title">Начало аренды</string>
+    <string name="booking_pick_end_title">Конец аренды</string>
+    <string name="booking_address_label">Адрес нахождения</string>
+    <string name="booking_rent_label">Аренда автомобиля</string>
+    <string name="booking_insurance_label">Страховка</string>
+    <string name="booking_total_label">Итого</string>
+    <string name="booking_deposit_label">Возвращаемый депозит</string>
+    <string name="booking_continue">Продолжить</string>
+    <string name="booking_period_days">× %1$s:</string>
+    <string name="booking_error_period">Конец аренды должен быть позже начала.</string>
+    <string name="booking_create_error">Не удалось оформить бронирование. Попробуйте снова.</string>
+
+    <!-- Удачной поездки -->
+    <string name="success_trip_title">Удачной поездки</string>
+    <string name="success_trip_message">Бронирование успешно создано</string>
+    <string name="success_trip_to_bookings">Перейти к своим бронированиям</string>
+    <string name="success_trip_home">Домой</string>
+
+    <!-- Мои бронирования -->
+    <string name="my_bookings_title">Мои бронирования</string>
+    <string name="my_bookings_empty">У вас пока нет бронирований</string>
+    <string name="booking_active_subtitle">Начало аренды: %1$s</string>
+    <string name="booking_completed_subtitle">Аренда завершена, %1$s</string>
+    <string name="booking_cancelled_subtitle">Бронирование отменено</string>
+    <string name="bookings_load_error">Не удалось загрузить данные. Попробуйте снова.</string>
+
+    <!-- Детальная информация о бронировании -->
+    <string name="booking_details_title">Бронирование # %1$d</string>
+    <string name="booking_details_driver">ФИО водителя</string>
+    <string name="booking_details_license">Номер ВУ</string>
+    <string name="booking_details_status">Статус аренды</string>
+    <string name="booking_details_rent">Аренда</string>
+    <string name="booking_details_total">Общая сумма</string>
+    <string name="booking_details_cancel">Отменить бронирование</string>
+    <string name="booking_status_approved">Одобрено</string>
+    <string name="booking_status_completed">Завершено</string>
+    <string name="booking_status_cancelled">Отменено</string>
+    <string name="booking_cancel_error">Не удалось отменить бронирование. Попробуйте снова.</string>
+    <string name="booking_cancel_confirm_title">Отменить бронирование?</string>
+    <string name="booking_cancel_confirm_yes">Отменить</string>
+    <string name="booking_cancel_confirm_no">Нет</string>
+</resources>
